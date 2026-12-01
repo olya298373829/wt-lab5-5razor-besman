@@ -1,55 +1,52 @@
 @page
-@model wt_lab5_5razor_besman.Pages.BankAccounts.CreateModel
+@model wt_lab8_8razor_postgresql_besman.Pages.BankAccounts.CreateModel
+
 @{
-    ViewData["Title"] = "Добавление счёта";
+    ViewData["Title"] = "Создать счёт";
 }
 
-<div class="container py-4">
-    <div class="row justify-content-center">
-        <div class="col-12 col-md-8 col-lg-6">
-            <div class="card shadow-sm rounded-4">
-                <div class="card-body">
-                    <h2 class="mb-4">Добавление счёта</h2>
-                    
-                    <form method="post">
-                        <div class="mb-3">
-                            <label asp-for="Account.Owner" class="form-label">Владелец</label>
-                            <input asp-for="Account.Owner" class="form-control" placeholder="например, Иванов И.И." />
-                            <span asp-validation-for="Account.Owner" class="text-danger"></span>
-                        </div>
-                        
-                        <div class="mb-3">
-                            <label asp-for="Account.AccountNumber" class="form-label">Номер счёта</label>
-                            <input asp-for="Account.AccountNumber" class="form-control" placeholder="BY00 0000 0000 0000" />
-                            <span asp-validation-for="Account.AccountNumber" class="text-danger"></span>
-                        </div>
+<h1>Создать счёт</h1>
 
-                        <div class="mb-3">
-                            <label asp-for="Account.Balance" class="form-label">Баланс</label>
-                            <input asp-for="Account.Balance" class="form-control" />
-                            <span asp-validation-for="Account.Balance" class="text-danger"></span>
-                        </div>
-
-                        <div class="mb-3">
-                            <label asp-for="Account.Currency" class="form-label">Валюта</label>
-                            <input asp-for="Account.Currency" class="form-control" />
-                            <span asp-validation-for="Account.Currency" class="text-danger"></span>
-                        </div>
-
-                        <div class="form-check mb-3">
-                            <input asp-for="Account.IsActive" class="form-check-input" />
-                            <label asp-for="Account.IsActive" class="form-check-label">Активен</label>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary">Сохранить</button>
-                        <a asp-page="/BankAccounts/Index" class="btn btn-secondary">Назад</a>
-                    </form>
-                </div>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div class="form-group">
+                <label asp-for="BankAccount.Owner" class="control-label"></label>
+                <input asp-for="BankAccount.Owner" class="form-control" />
+                <span asp-validation-for="BankAccount.Owner" class="text-danger"></span>
             </div>
-        </div>
+            <div class="form-group">
+                <label asp-for="BankAccount.AccountNumber" class="control-label"></label>
+                <input asp-for="BankAccount.AccountNumber" class="form-control" />
+                <span asp-validation-for="BankAccount.AccountNumber" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BankAccount.Balance" class="control-label"></label>
+                <input asp-for="BankAccount.Balance" class="form-control" />
+                <span asp-validation-for="BankAccount.Balance" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BankAccount.Currency" class="control-label"></label>
+                <input asp-for="BankAccount.Currency" class="form-control" />
+                <span asp-validation-for="BankAccount.Currency" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="BankAccount.IsActive" /> @Html.DisplayNameFor(model => model.BankAccount.IsActive)
+                </label>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Создать" class="btn btn-primary" />
+            </div>
+        </form>
     </div>
 </div>
 
+<div>
+    <a asp-page="Index">Назад к списку</a>
+</div>
+
 @section Scripts {
-    <partial name="_ValidationScriptsPartial" />
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
 }

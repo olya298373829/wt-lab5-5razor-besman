@@ -1,41 +1,71 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using wt_lab5_5razor_besman.Data;
-using wt_lab5_5razor_besman.Models;
+using Microsoft.EntityFrameworkCore;
+using wt_lab8_8razor_postgresql_besman.Data;
+using wt_lab8_8razor_postgresql_besman.Models;
 
-namespace wt_lab5_5razor_besman.Pages.BankAccounts;
+namespace wt_lab8_8razor_postgresql_besman.Pages.BankAccounts;
 
 public class EditModel : PageModel
 {
-    [BindProperty]
-    public BankAccount Account { get; set; } = new();
+    private readonly AppDbContext _context;
 
-    // GET: показываем форму с текущими данными
-    public IActionResult OnGet(int id)
+    public EditModel(AppDbContext context)
     {
-        var existing = BankAccountStore.Accounts.FirstOrDefault(x => x.Id == id);
-        if (existing == null) return NotFound();
+        _context = context;
+    }
 
-        Account = existing;
+    [BindProperty]
+    public BankAccount BankAccount { get; set; } = default!;
+
+    public async Task<IActionResult> OnGetAsync(int? id)
+    {
+        if (id == null)
+        {
+            return NotFound();
+        }
+
+        // Используем FindAsync
+        var bankaccount = await _context.BankAccounts.FindAsync(id);
+        
+        if (bankaccount == null)
+        {
+            return NotFound();
+        }
+        BankAccount = bankaccount;
         return Page();
     }
 
-    // POST: сохраняем изменения
-    public IActionResult OnPost()
+    public async Task<IActionResult> OnPostAsync()
     {
-        if (!ModelState.IsValid) return Page();
+        if (!ModelState.IsValid)
+        {
+            return Page();
+        }
 
-        var existing = BankAccountStore.Accounts.FirstOrDefault(x => x.Id == Account.Id);
-        if (existing == null) return NotFound();
+        _context.Attach(BankAccount).State = EntityState.Modified;
 
-        // Обновляем поля
-        existing.Owner = Account.Owner;
-        existing.AccountNumber = Account.AccountNumber;
-        existing.Balance = Account.Balance;
-        existing.Currency = Account.Currency;
-        existing.IsActive = Account.IsActive;
+        try
+        {
+            await _context.SaveChangesAsync();
+        }
+        catch (DbUpdateConcurrencyException)
+        {
+            if (!BankAccountExists(BankAccount.Id))
+            {
+                return NotFound();
+            }
+            else
+            {
+                throw;
+            }
+        }
 
-        // Возвращаемся к списку
         return RedirectToPage("./Index");
+    }
+
+    private bool BankAccountExists(int id)
+    {
+        return _context.BankAccounts.Any(e => e.Id == id);
     }
 }

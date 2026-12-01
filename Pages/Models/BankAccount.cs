@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace wt_lab5_5razor_besman.Models;
+namespace wt_lab8_8razor_postgresql_besman.Models;
 
 public class BankAccount
 {
@@ -23,4 +23,8 @@ public class BankAccount
 
     [Display(Name = "Активен")]
     public bool IsActive { get; set; }
+
+    // ВОТ ЗДЕСЬ мы добавили новое поле ВНУТРИ класса
+    [Display(Name = "Описание")]
+    public string? Description { get; set; } 
 }

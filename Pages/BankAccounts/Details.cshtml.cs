@@ -1,18 +1,39 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using wt_lab5_5razor_besman.Data;
-using wt_lab5_5razor_besman.Models;
+using wt_lab8_8razor_postgresql_besman.Data;
+using wt_lab8_8razor_postgresql_besman.Models;
 
-namespace wt_lab5_5razor_besman.Pages.BankAccounts;
+namespace wt_lab8_8razor_postgresql_besman.Pages.BankAccounts;
 
 public class DetailsModel : PageModel
 {
-    public BankAccount? Account { get; set; }
+    private readonly AppDbContext _context;
 
-    public IActionResult OnGet(int id)
+    public DetailsModel(AppDbContext context)
     {
-        Account = BankAccountStore.Accounts.FirstOrDefault(x => x.Id == id);
-        if (Account == null) return NotFound();
+        _context = context;
+    }
+
+    public BankAccount BankAccount { get; set; } = default!;
+
+    public async Task<IActionResult> OnGetAsync(int? id)
+    {
+        if (id == null)
+        {
+            return NotFound();
+        }
+
+        // Используем FindAsync для поиска по ID (как требует лаба)
+        var bankaccount = await _context.BankAccounts.FindAsync(id);
+        
+        if (bankaccount == null)
+        {
+            return NotFound();
+        }
+        else
+        {
+            BankAccount = bankaccount;
+        }
         return Page();
     }
 }

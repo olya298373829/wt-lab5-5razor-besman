@@ -18561,13 +18561,13 @@
       ]
     },
     {
-      "Route": "wt-lab5-5razor-besman.styles.css",
-      "AssetFile": "wt-lab5-5razor-besman.styles.css.gz",
+      "Route": "wt-lab8-8razor-postgresql-besman.jef86awxfh.styles.css",
+      "AssetFile": "wt-lab8-8razor-postgresql-besman.styles.css.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.001828153565"
+          "Quality": "0.001808318264"
         }
       ],
       "ResponseHeaders": [
@@ -18577,7 +18577,7 @@
         },
         {
           "Name": "Cache-Control",
-          "Value": "no-cache"
+          "Value": "max-age=31536000, immutable"
         },
         {
           "Name": "Content-Encoding",
@@ -18585,7 +18585,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "546"
+          "Value": "552"
         },
         {
           "Name": "Content-Type",
@@ -18593,15 +18593,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"my35rEuDihD/0eDWBqP3u9xEwOvGmljVp01eEk/vS0Q=\""
+          "Value": "\"QlkxxWWu6MvKDJI0RaikgLGiQkY+ch7K4k6cIug+4p4=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA=\""
+          "Value": "W/\"+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 03 Nov 2026 18:51:00 GMT"
+          "Value": "Tue, 24 Nov 2026 09:43:44 GMT"
         },
         {
           "Name": "Vary",
@@ -18610,14 +18610,22 @@
       ],
       "EndpointProperties": [
         {
+          "Name": "fingerprint",
+          "Value": "jef86awxfh"
+        },
+        {
           "Name": "integrity",
-          "Value": "sha256-+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA="
+          "Value": "sha256-+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY="
+        },
+        {
+          "Name": "label",
+          "Value": "wt-lab8-8razor-postgresql-besman.styles.css"
         }
       ]
     },
     {
-      "Route": "wt-lab5-5razor-besman.styles.css",
-      "AssetFile": "wt-lab5-5razor-besman.styles.css",
+      "Route": "wt-lab8-8razor-postgresql-besman.jef86awxfh.styles.css",
+      "AssetFile": "wt-lab8-8razor-postgresql-besman.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -18626,11 +18634,11 @@
         },
         {
           "Name": "Cache-Control",
-          "Value": "no-cache"
+          "Value": "max-age=31536000, immutable"
         },
         {
           "Name": "Content-Length",
-          "Value": "1139"
+          "Value": "1150"
         },
         {
           "Name": "Content-Type",
@@ -18638,23 +18646,31 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA=\""
+          "Value": "\"+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 03 Nov 2026 18:51:00 GMT"
+          "Value": "Tue, 24 Nov 2026 09:43:44 GMT"
         }
       ],
       "EndpointProperties": [
         {
+          "Name": "fingerprint",
+          "Value": "jef86awxfh"
+        },
+        {
           "Name": "integrity",
-          "Value": "sha256-+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA="
+          "Value": "sha256-+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY="
+        },
+        {
+          "Name": "label",
+          "Value": "wt-lab8-8razor-postgresql-besman.styles.css"
         }
       ]
     },
     {
-      "Route": "wt-lab5-5razor-besman.styles.css.gz",
-      "AssetFile": "wt-lab5-5razor-besman.styles.css.gz",
+      "Route": "wt-lab8-8razor-postgresql-besman.jef86awxfh.styles.css.gz",
+      "AssetFile": "wt-lab8-8razor-postgresql-besman.styles.css.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -18663,7 +18679,7 @@
         },
         {
           "Name": "Cache-Control",
-          "Value": "no-cache"
+          "Value": "max-age=31536000, immutable"
         },
         {
           "Name": "Content-Encoding",
@@ -18671,7 +18687,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "546"
+          "Value": "552"
         },
         {
           "Name": "Content-Type",
@@ -18679,11 +18695,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"my35rEuDihD/0eDWBqP3u9xEwOvGmljVp01eEk/vS0Q=\""
+          "Value": "\"QlkxxWWu6MvKDJI0RaikgLGiQkY+ch7K4k6cIug+4p4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 03 Nov 2026 18:51:00 GMT"
+          "Value": "Tue, 24 Nov 2026 09:43:44 GMT"
         },
         {
           "Name": "Vary",
@@ -18692,19 +18708,27 @@
       ],
       "EndpointProperties": [
         {
+          "Name": "fingerprint",
+          "Value": "jef86awxfh"
+        },
+        {
           "Name": "integrity",
-          "Value": "sha256-my35rEuDihD/0eDWBqP3u9xEwOvGmljVp01eEk/vS0Q="
+          "Value": "sha256-QlkxxWWu6MvKDJI0RaikgLGiQkY+ch7K4k6cIug+4p4="
+        },
+        {
+          "Name": "label",
+          "Value": "wt-lab8-8razor-postgresql-besman.styles.css.gz"
         }
       ]
     },
     {
-      "Route": "wt-lab5-5razor-besman.w2x2bs2ral.styles.css",
-      "AssetFile": "wt-lab5-5razor-besman.styles.css.gz",
+      "Route": "wt-lab8-8razor-postgresql-besman.styles.css",
+      "AssetFile": "wt-lab8-8razor-postgresql-besman.styles.css.gz",
       "Selectors": [
         {
           "Name": "Content-Encoding",
           "Value": "gzip",
-          "Quality": "0.001828153565"
+          "Quality": "0.001808318264"
         }
       ],
       "ResponseHeaders": [
@@ -18714,7 +18738,7 @@
         },
         {
           "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
+          "Value": "no-cache"
         },
         {
           "Name": "Content-Encoding",
@@ -18722,7 +18746,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "546"
+          "Value": "552"
         },
         {
           "Name": "Content-Type",
@@ -18730,15 +18754,15 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"my35rEuDihD/0eDWBqP3u9xEwOvGmljVp01eEk/vS0Q=\""
+          "Value": "\"QlkxxWWu6MvKDJI0RaikgLGiQkY+ch7K4k6cIug+4p4=\""
         },
         {
           "Name": "ETag",
-          "Value": "W/\"+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA=\""
+          "Value": "W/\"+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 03 Nov 2026 18:51:00 GMT"
+          "Value": "Tue, 24 Nov 2026 09:43:44 GMT"
         },
         {
           "Name": "Vary",
@@ -18747,22 +18771,14 @@
       ],
       "EndpointProperties": [
         {
-          "Name": "fingerprint",
-          "Value": "w2x2bs2ral"
-        },
-        {
           "Name": "integrity",
-          "Value": "sha256-+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA="
-        },
-        {
-          "Name": "label",
-          "Value": "wt-lab5-5razor-besman.styles.css"
+          "Value": "sha256-+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY="
         }
       ]
     },
     {
-      "Route": "wt-lab5-5razor-besman.w2x2bs2ral.styles.css",
-      "AssetFile": "wt-lab5-5razor-besman.styles.css",
+      "Route": "wt-lab8-8razor-postgresql-besman.styles.css",
+      "AssetFile": "wt-lab8-8razor-postgresql-besman.styles.css",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -18771,11 +18787,11 @@
         },
         {
           "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
+          "Value": "no-cache"
         },
         {
           "Name": "Content-Length",
-          "Value": "1139"
+          "Value": "1150"
         },
         {
           "Name": "Content-Type",
@@ -18783,31 +18799,23 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA=\""
+          "Value": "\"+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 03 Nov 2026 18:51:00 GMT"
+          "Value": "Tue, 24 Nov 2026 09:43:44 GMT"
         }
       ],
       "EndpointProperties": [
         {
-          "Name": "fingerprint",
-          "Value": "w2x2bs2ral"
-        },
-        {
           "Name": "integrity",
-          "Value": "sha256-+M4CrSxbcON+Govvo6oG2sQTsKoNB/4UkoeqILMZNQA="
-        },
-        {
-          "Name": "label",
-          "Value": "wt-lab5-5razor-besman.styles.css"
+          "Value": "sha256-+20lmsgOWd5BcdxYSbAQFI8E4vpoa2H9OKOtT0HPPYY="
         }
       ]
     },
     {
-      "Route": "wt-lab5-5razor-besman.w2x2bs2ral.styles.css.gz",
-      "AssetFile": "wt-lab5-5razor-besman.styles.css.gz",
+      "Route": "wt-lab8-8razor-postgresql-besman.styles.css.gz",
+      "AssetFile": "wt-lab8-8razor-postgresql-besman.styles.css.gz",
       "Selectors": [],
       "ResponseHeaders": [
         {
@@ -18816,7 +18824,7 @@
         },
         {
           "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
+          "Value": "no-cache"
         },
         {
           "Name": "Content-Encoding",
@@ -18824,7 +18832,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "546"
+          "Value": "552"
         },
         {
           "Name": "Content-Type",
@@ -18832,11 +18840,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"my35rEuDihD/0eDWBqP3u9xEwOvGmljVp01eEk/vS0Q=\""
+          "Value": "\"QlkxxWWu6MvKDJI0RaikgLGiQkY+ch7K4k6cIug+4p4=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Tue, 03 Nov 2026 18:51:00 GMT"
+          "Value": "Tue, 24 Nov 2026 09:43:44 GMT"
         },
         {
           "Name": "Vary",
@@ -18845,16 +18853,8 @@
       ],
       "EndpointProperties": [
         {
-          "Name": "fingerprint",
-          "Value": "w2x2bs2ral"
-        },
-        {
           "Name": "integrity",
-          "Value": "sha256-my35rEuDihD/0eDWBqP3u9xEwOvGmljVp01eEk/vS0Q="
-        },
-        {
-          "Name": "label",
-          "Value": "wt-lab5-5razor-besman.styles.css.gz"
+          "Value": "sha256-QlkxxWWu6MvKDJI0RaikgLGiQkY+ch7K4k6cIug+4p4="
         }
       ]
     }

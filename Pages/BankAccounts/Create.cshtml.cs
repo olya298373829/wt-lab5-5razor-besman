@@ -1,38 +1,37 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using wt_lab5_5razor_besman.Data;
-using wt_lab5_5razor_besman.Models;
+using wt_lab8_8razor_postgresql_besman.Data;
+using wt_lab8_8razor_postgresql_besman.Models;
 
-namespace wt_lab5_5razor_besman.Pages.BankAccounts;
+namespace wt_lab8_8razor_postgresql_besman.Pages.BankAccounts;
 
 public class CreateModel : PageModel
 {
-    // [BindProperty] связывает поля формы с этим свойством
-    [BindProperty]
-    public BankAccount Account { get; set; } = new();
+    private readonly AppDbContext _context;
 
-    public void OnGet()
+    public CreateModel(AppDbContext context)
     {
-        // Пустой метод для показа формы
+        _context = context;
     }
 
-    public IActionResult OnPost()
+    [BindProperty]
+    public BankAccount BankAccount { get; set; } = default!;
+
+    public IActionResult OnGet()
     {
-        // Если данные из формы не прошли валидацию, возвращаем ту же страницу
-        if (!ModelState.IsValid)
+        return Page();
+    }
+
+    public async Task<IActionResult> OnPostAsync()
+    {
+        if (!ModelState.IsValid || _context.BankAccounts == null || BankAccount == null)
         {
             return Page();
         }
 
-        // Присваиваем новый ID (максимальный + 1)
-        Account.Id = BankAccountStore.Accounts.Any() 
-            ? BankAccountStore.Accounts.Max(x => x.Id) + 1 
-            : 1;
+        _context.BankAccounts.Add(BankAccount);
+        await _context.SaveChangesAsync();
 
-        // Добавляем в общее хранилище
-        BankAccountStore.Accounts.Add(Account);
-
-        // Перенаправляем на список счетов
         return RedirectToPage("./Index");
     }
 }
