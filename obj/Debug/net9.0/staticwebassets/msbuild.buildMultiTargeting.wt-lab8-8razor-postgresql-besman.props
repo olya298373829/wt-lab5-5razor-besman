@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\wt-lab8-8razor-postgresql-besman.props" />
-</Project>
